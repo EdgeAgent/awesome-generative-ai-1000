@@ -4,6 +4,8 @@
 [![GitHub stars](https://img.shields.io/github/stars/EdgeAgent/awesome-generative-ai-1000?style=social)](https://github.com/EdgeAgent/awesome-generative-ai-1000)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
+![Awesome Generative AI 1000 social preview](https://raw.githubusercontent.com/EdgeAgent/awesome-generative-ai-1000/main/assets/social-preview.png)
+
 > A meticulously curated list of **1,000 high-impact repositories** for building the future of AI. From autonomous agents to production-grade LLM infrastructure.
 
 ---
