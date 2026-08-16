@@ -1,0 +1,1 @@
+{'Agentic AI Frameworks': 0, 'Generative AI & LLM Ecosystem': 0, 'Computer Vision & Multimodal': 0, 'Machine Learning & Data Science': 0, 'Developer Tooling & DevOps': 0, 'Education & Curated Lists': 0, 'Miscellaneous / New Discoveries': 0, 'Game-Changing Mashup Ideas': 0}

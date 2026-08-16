@@ -1,12 +1,31 @@
-# 🚀 Awesome Generative AI & Agentic Systems (1,000+ Repos)
+<div align="center">
+
+<img src="assets/awesome-ai-banner.png" alt="Awesome Generative AI 1000 Banner" width="100%"/>
+
+# 🚀 Awesome Generative AI 1000
+### *The Definitive Catalogue of 1,000+ High-Impact AI & Agentic Frameworks*
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![GitHub stars](https://img.shields.io/github/stars/EdgeAgent/awesome-generative-ai-1000?style=social)](https://github.com/EdgeAgent/awesome-generative-ai-1000)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![GitHub stars](https://img.shields.io/github/stars/EdgeAgent/awesome-generative-ai-1000?style=for-the-badge&logo=github&color=blue)](https://github.com/EdgeAgent/awesome-generative-ai-1000/stargazers)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
+[![Repos: 1000+](https://img.shields.io/badge/Frameworks-1000%2B-success?style=for-the-badge)]()
 
-![Awesome Generative AI 1000 social preview](https://raw.githubusercontent.com/EdgeAgent/awesome-generative-ai-1000/main/assets/social-preview.png)
+**Stop searching, start building.** This is a meticulously curated, production-focused list of **1,000+ game-changing repositories** for the next generation of AI. From autonomous agent swarms to enterprise-grade LLM infrastructure, we've indexed the entire ecosystem so you don't have to.
 
-> A meticulously curated list of **1,000 high-impact repositories** for building the future of AI. From autonomous agents to production-grade LLM infrastructure.
+</div>
+
+---
+
+## 📊 The Generative AI Ecosystem at a Glance
+
+Our catalogue spans the entire breadth of modern AI engineering. We've categorized over 1,000 frameworks to help you navigate the noise and find the exact tool for your stack.
+
+<div align="center">
+  <img src="assets/ecosystem_distribution.png" alt="Ecosystem Distribution Chart" width="85%"/>
+  <p><em>Figure 1: Distribution of 1,000+ repositories across core AI engineering categories.</em></p>
+</div>
+
+---
 
 ---
 
