@@ -591,6 +591,7 @@ Our catalogue spans the entire breadth of modern AI engineering. We've categoriz
 | 906 | [codex-mobile](https://github.com/friuns2/codex-mobile) | 🚀 Run Codex Mobile Anywhere: Linux, Windows, or Termux on Android 🚀 | `855` | 2026-08-11 |
 | 907 | [applied-ai-engineering-samples](https://github.com/GoogleCloudPlatform/applied-ai-engineering-samples) | This repository compiles code samples and notebooks demonstrating how to use Generative AI on Google Cloud Vertex AI. | `845` | 2026-08-05 |
 | 928 | [vertex-ai-samples](https://github.com/GoogleCloudPlatform/vertex-ai-samples) | Notebooks, code samples, sample apps, and other resources that demonstrate how to use, develop and manage machine learning and generative AI workflows using Google Cloud Vertex AI. | `774` | 2026-08-11 |
+| — | [agent-qa](https://github.com/vostride/agent-qa) | Source-available QA agent for natural-language web and mobile tests, with persistent test memory, a CLI, and an MCP server. | `831` | 2026-08-03 |
 | 947 | [Awesome-CVPR2026-CVPR2025-ICCV2025-CVPR2024-ECCV2026-ECCV2024-AIGC](https://github.com/Kobaayyy/Awesome-CVPR2026-CVPR2025-ICCV2025-CVPR2024-ECCV2026-ECCV2024-AIGC) | A Collection of Papers and Codes for CVPR2026/CVPR2025/ICCV2025/CVPR2024/ECCV2026/ECCV2024 AIGC | `674` | 2026-08-05 |
 | 973 | [obsidian-copilot](https://github.com/eugeneyan/obsidian-copilot) | 🤖 A prototype assistant for writing and thinking | `562` | 2026-08-08 |
 
