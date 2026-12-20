@@ -593,6 +593,7 @@ Our catalogue spans the entire breadth of modern AI engineering. We've categoriz
 | 928 | [vertex-ai-samples](https://github.com/GoogleCloudPlatform/vertex-ai-samples) | Notebooks, code samples, sample apps, and other resources that demonstrate how to use, develop and manage machine learning and generative AI workflows using Google Cloud Vertex AI. | `774` | 2026-08-11 |
 | 947 | [Awesome-CVPR2026-CVPR2025-ICCV2025-CVPR2024-ECCV2026-ECCV2024-AIGC](https://github.com/Kobaayyy/Awesome-CVPR2026-CVPR2025-ICCV2025-CVPR2024-ECCV2026-ECCV2024-AIGC) | A Collection of Papers and Codes for CVPR2026/CVPR2025/ICCV2025/CVPR2024/ECCV2026/ECCV2024 AIGC | `674` | 2026-08-05 |
 | 973 | [obsidian-copilot](https://github.com/eugeneyan/obsidian-copilot) | 🤖 A prototype assistant for writing and thinking | `562` | 2026-08-08 |
+| [ReMynd](https://remyndai.com) | macOS | Local photographic memory for your Mac and your AI agents. | - | - |
 
 ## 📚 Education & Curated Lists
 
